@@ -1,0 +1,32 @@
+REVIEWIQ — PHASE 7
+
+Copy app.py, the two Python files in src/, and examples/sample_reviews.csv
+into the matching locations in your existing ReviewIQ project. Do not
+replace your src folder: merge it. Keep all previous modules and models.
+
+From the ReviewIQ root in Windows PowerShell:
+  .\.venv\Scripts\python.exe -m pip install streamlit plotly
+  .\.venv\Scripts\python.exe -m streamlit run app.py
+
+This phase uses the existing local model (models/sentiment_pipeline.joblib),
+category_rules.py, categorization.py, preprocessing.py and evaluation reports.
+No model is included or retrained. Use the same virtual environment as Phase 4.
+
+Test single reviews, blank input, the synthetic sample CSV, filtering and CSV
+exports. Business Insights uses the most recent successful bulk upload in the
+current session. Model Performance reads your actual saved evaluation files.
+Uploads are limited to 10,000 data rows and 20 MB; invalid reviews remain in
+the output with error messages. The row column refers to 1-based parsed data
+records, not physical CSV line numbers. Exports contain review text and
+predictions, not every original column. Formula-like strings are escaped in
+CSV exports for safer spreadsheet viewing.
+
+The app is designed for local use. It makes no external inference calls.
+Review-level negative sentiment and primary categories are associations, not
+verified aspect-level complaints or root causes. Category agreement uses
+AI-assisted reference labels from Phase 5, not human-verified ground truth.
+
+Testing performed by ChatGPT: Python syntax compilation and smoke checks of
+inference and aggregation using small fitted classifiers and a stub category
+module. Full Streamlit UI and your actual model have not been run here.
+Disclose AI assistance as required in your assignment.

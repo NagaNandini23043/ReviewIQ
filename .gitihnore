@@ -1,0 +1,25 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+# Large or potentially sensitive raw and derived datasets
+/data/raw/
+/data/processed/cleaned_reviews.csv
+/data/processed/train_reviews.csv
+/data/processed/test_reviews.csv
+# Review these outputs before sharing; they contain customer review text
+/reports/evaluation/test_predictions.csv
+/reports/evaluation/all_incorrect_predictions.csv
+/reports/evaluation/selected_error_analysis.csv
+/reports/categorization/bulk_analysis_results.csv
+/reports/categorization/category_evaluation_results.csv
+/reports/categorization/category_error_analysis.csv
+/data/processed/category_validation.csv
+/examples/demo_reviews.csv

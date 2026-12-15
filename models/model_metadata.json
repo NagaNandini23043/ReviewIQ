@@ -1,0 +1,22 @@
+{
+    "project": "ReviewIQ",
+    "model_name": "Logistic Regression Balanced - Tuned",
+    "classifier": "LogisticRegression",
+    "selection_metric": "Macro F1",
+    "cv_macro_f1": 0.657201780158733,
+    "training_records": 24000,
+    "cross_validation_folds": 5,
+    "classes": [
+        "Negative",
+        "Neutral",
+        "Positive"
+    ],
+    "vocabulary_size": 30000,
+    "selected_parameters": {
+        "classifier__C": 5.0,
+        "classifier__class_weight": "balanced"
+    },
+    "random_state": 42,
+    "sklearn_version": "1.9.1",
+    "score_type": "probability"
+}

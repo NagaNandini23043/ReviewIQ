@@ -1,0 +1,4 @@
+Sentiment,count,mean,median,min,max,std
+Positive,23385,77.18,54.0,6,2092,76.13
+Neutral,2267,95.48,68.0,14,1433,87.04
+Negative,4348,88.21,64.0,13,1456,86.74

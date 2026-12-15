@@ -1,0 +1,20 @@
+{
+    "model_name": "Logistic Regression Balanced - Tuned",
+    "training_records": 24000,
+    "testing_records": 6000,
+    "accuracy": 0.8405,
+    "macro_precision": 0.6431938740389881,
+    "macro_recall": 0.6759939190533134,
+    "macro_f1": 0.6580380707733978,
+    "weighted_f1": 0.8459085247217732,
+    "cv_macro_f1": 0.657201780158733,
+    "generalization_gap": -0.0008362906146648363,
+    "correct_predictions": 5043,
+    "incorrect_predictions": 957,
+    "negative_recall": 0.7160919540229885,
+    "neutral_recall": 0.40618101545253865,
+    "positive_recall": 0.9057087876844131,
+    "score_type": "Predicted probability",
+    "selection_method": "Training-data cross-validation using Macro F1",
+    "label_source": "Sentiment labels derived from customer star ratings"
+}

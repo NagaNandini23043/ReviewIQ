@@ -1,0 +1,10 @@
+Metric,Value
+Training Reviews,24000.0
+Total Features,30000.0
+Unigrams,6778.0
+Bigrams,23222.0
+Non-zero Elements,2462729.0
+Sparsity Percentage,99.658
+Dense Memory MiB,5493.16
+Sparse Memory MiB,28.28
+Memory Reduction Percentage,99.49

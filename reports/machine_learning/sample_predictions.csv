@@ -1,0 +1,11 @@
+Review,Predicted_Sentiment,Confidence
+The product quality is excellent and tastes amazing.,Positive,0.987
+The delivery was extremely late and the package was damaged.,Negative,0.5382
+"The product is okay, nothing particularly special.",Neutral,0.9791
+I will never purchase this product again.,Negative,0.9927
+Great value for money. Highly recommended!,Positive,0.9938
+The product arrived yesterday and I have not tried it yet.,Positive,0.7731
+The taste was terrible and it was a complete waste of money.,Negative,0.9985
+Customer support was helpful and resolved my problem quickly.,Positive,0.572
+The product is not good.,Neutral,0.5054
+The product tastes good but the delivery was disappointing.,Negative,0.6376

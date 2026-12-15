@@ -1,0 +1,13 @@
+ReviewIQ Phase 8 — Testing and reproducibility
+Extract into the existing ReviewIQ project root, merging tests/ (do not delete previous files).
+From PowerShell at ReviewIQ root:
+  .\.venv\Scripts\python.exe -m pip install pytest
+  .\.venv\Scripts\python.exe -m pytest tests/test_reviewiq_unit.py -v
+  .\.venv\Scripts\python.exe -m pytest tests/test_reviewiq_project.py -v
+  .\.venv\Scripts\python.exe -m pytest tests/test_reviewiq_unit.py tests/test_reviewiq_project.py -v --junitxml=reports/evaluation/automated_tests.xml
+  .\.venv\Scripts\python.exe -m pip check
+  .\.venv\Scripts\python.exe -m compileall -q src app.py tests
+  .\.venv\Scripts\python.exe scripts/export_environment.py
+Tests do not modify or retrain your saved production model. Integration tests require the previous artifacts and are not skipped when absent. Only load trusted local joblib files.
+Review the suggested gitignore additions and merge them into your existing .gitignore; do not overwrite blindly. Inspect git status and staged files before committing. Do not publish private information or data without permission.
+Category labels are AI-assisted references, not verified human ground truth. Functional tests are not model accuracy. Spot-check at least five actual misclassifications from reports/evaluation/selected_error_analysis.csv and write case-specific explanations.

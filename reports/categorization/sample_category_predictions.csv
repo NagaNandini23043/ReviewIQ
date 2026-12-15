@@ -1,0 +1,10 @@
+Review,Primary_Category,All_Categories,Category_Score,Primary_Tie
+The food has a terrible taste and poor quality.,Product Quality,Product Quality,7,False
+My order arrived late and the packaging was damaged.,Delivery & Logistics,Delivery & Logistics,7,False
+This product is too expensive.,Pricing,Pricing,5,False
+The customer support team was very helpful.,Customer Service,Customer Service,5,False
+My refund request was rejected.,Returns & Refunds,Returns & Refunds,5,False
+I purchased this yesterday.,Other,Other,0,False
+Excellent quality and great taste.,Product Quality,Product Quality,7,False
+Fast delivery and reasonable price.,Delivery & Logistics,"Delivery & Logistics, Pricing",5,True
+Poor customer service and refund denied.,Returns & Refunds,"Returns & Refunds, Customer Service",5,True

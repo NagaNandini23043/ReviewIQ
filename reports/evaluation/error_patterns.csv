@@ -1,0 +1,7 @@
+Sentiment,Predicted_Sentiment,Error_Count
+Positive,Negative,228
+Positive,Neutral,213
+Neutral,Positive,137
+Neutral,Negative,132
+Negative,Positive,124
+Negative,Neutral,123

@@ -1,0 +1,7 @@
+{
+    "validation_records": 60,
+    "primary_category_accuracy": 0.5333333333333333,
+    "multi_category_micro_f1": 0.6233766233766234,
+    "category_coverage": 65.13333333333333,
+    "multi_category_reviews": 462
+}

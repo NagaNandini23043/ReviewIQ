@@ -1,0 +1,8 @@
+Review,Expected,Predicted,Passed
+The food has poor quality.,Product Quality,Product Quality,True
+My order arrived late.,Delivery & Logistics,Delivery & Logistics,True
+This item is too expensive.,Pricing,Pricing,True
+Customer service was excellent.,Customer Service,Customer Service,True
+My refund was delayed.,Returns & Refunds,Returns & Refunds,True
+I purchased this yesterday.,Other,Other,True
+The experience was priceless.,Other,Other,True
